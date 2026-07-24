@@ -1,0 +1,12 @@
+{
+    "salt": "glB7LyZqkD6uN7+o1xRUXA==",
+    "entries": {
+        "github.com": {
+            "username": "akshay_06",
+            "password_data": {
+                "nonce": "Vlfp97/GGvRG8o6t",
+                "ciphertext": "TkCn9Mh7l3ku/AnoXom9jk2Ft3srPA=="
+            }
+        }
+    }
+}
